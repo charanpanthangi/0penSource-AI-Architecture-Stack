@@ -1,0 +1,5 @@
+chunk_size: 1000
+overlap: 150
+top_k: 4
+store: chroma
+reranker: lexical

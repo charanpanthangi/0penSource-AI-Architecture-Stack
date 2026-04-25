@@ -1,0 +1,8 @@
+tools:
+  - search_docs
+  - query_sql
+  - run_python
+  - read_file
+  - write_file
+  - web_lookup
+  - vector_search
