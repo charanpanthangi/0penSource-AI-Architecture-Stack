@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zero-cost-ai-stack"
+version = "0.1.0"
+description = "Production-grade open AI architecture stack"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Open Source Contributors" }]
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "-q"

@@ -1,0 +1,6 @@
+routes:
+  rag_keywords: [summarize, document, pdf, doc]
+  analytics_keywords: [sql, trend, analytics, sales, dashboard]
+  code_keywords: [code, script, debug, refactor, python]
+  tools_keywords: [latest, web, internet, news]
+default: chat

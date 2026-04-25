@@ -1,0 +1,8 @@
+default: llama3
+fallback:
+  - gemma
+  - mistral
+available:
+  - llama3
+  - gemma
+  - mistral
